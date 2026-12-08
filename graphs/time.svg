@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 690" width="960" height="690" role="img">
+<title>Elapsed time (ns)</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#1d2633">
+<text x="480" y="31" text-anchor="middle" font-size="22">Elapsed time (ns) by input length</text>
+<text x="480" y="53" text-anchor="middle" fill="#526074">Condition medians • Shared log₁₀(1 + value) scale</text>
+<text x="70" y="90" font-weight="bold">Prefix-only</text>
+<line x1="70" y1="289.9983931907561" x2="440" y2="289.9983931907561" stroke="#dfe4eb" />
+<text x="63" y="293.9983931907561" text-anchor="end" font-size="10">10,000</text>
+<line x1="70" y1="252.99983931184514" x2="440" y2="252.99983931184514" stroke="#dfe4eb" />
+<text x="63" y="256.9998393118451" text-anchor="end" font-size="10">100,000</text>
+<line x1="70" y1="215.9999839311122" x2="440" y2="215.9999839311122" stroke="#dfe4eb" />
+<text x="63" y="219.9999839311122" text-anchor="end" font-size="10">1,000,000</text>
+<line x1="70" y1="178.9999983931105" x2="440" y2="178.9999983931105" stroke="#dfe4eb" />
+<text x="63" y="182.9999983931105" text-anchor="end" font-size="10">10,000,000</text>
+<line x1="70" y1="141.99999983931102" x2="440" y2="141.99999983931102" stroke="#dfe4eb" />
+<text x="63" y="145.99999983931102" text-anchor="end" font-size="10">100,000,000</text>
+<text x="70.0" y="310" text-anchor="middle">10</text>
+<text x="162.5" y="310" text-anchor="middle">50</text>
+<text x="255.0" y="310" text-anchor="middle">100</text>
+<text x="347.5" y="310" text-anchor="middle">500</text>
+<text x="440.0" y="310" text-anchor="middle">1000</text>
+<polyline points="70.00,261.84 162.50,213.28 255.00,191.08 347.50,136.95 440.00,112.35" fill="none" stroke="#36588d" stroke-width="2" />
+<polyline points="70.00,279.25 162.50,234.71 255.00,212.92 347.50,161.59 440.00,135.49" fill="none" stroke="#b33e40" stroke-width="2" />
+<polyline points="70.00,261.53 162.50,213.24 255.00,191.03 347.50,136.92 440.00,112.38" fill="none" stroke="#00806b" stroke-width="2" />
+<polyline points="70.00,278.40 162.50,234.71 255.00,212.86 347.50,161.61 440.00,135.45" fill="none" stroke="#90602a" stroke-width="4" />
+<polyline points="70.00,277.11 162.50,234.52 255.00,212.83 347.50,161.55 440.00,135.40" fill="none" stroke="#823da3" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="540" y="90" font-weight="bold">Suffix-only</text>
+<line x1="540" y1="289.9983931907561" x2="910" y2="289.9983931907561" stroke="#dfe4eb" />
+<text x="533" y="293.9983931907561" text-anchor="end" font-size="10">10,000</text>
+<line x1="540" y1="252.99983931184514" x2="910" y2="252.99983931184514" stroke="#dfe4eb" />
+<text x="533" y="256.9998393118451" text-anchor="end" font-size="10">100,000</text>
+<line x1="540" y1="215.9999839311122" x2="910" y2="215.9999839311122" stroke="#dfe4eb" />
+<text x="533" y="219.9999839311122" text-anchor="end" font-size="10">1,000,000</text>
+<line x1="540" y1="178.9999983931105" x2="910" y2="178.9999983931105" stroke="#dfe4eb" />
+<text x="533" y="182.9999983931105" text-anchor="end" font-size="10">10,000,000</text>
+<line x1="540" y1="141.99999983931102" x2="910" y2="141.99999983931102" stroke="#dfe4eb" />
+<text x="533" y="145.99999983931102" text-anchor="end" font-size="10">100,000,000</text>
+<text x="540.0" y="310" text-anchor="middle">10</text>
+<text x="632.5" y="310" text-anchor="middle">50</text>
+<text x="725.0" y="310" text-anchor="middle">100</text>
+<text x="817.5" y="310" text-anchor="middle">500</text>
+<text x="910.0" y="310" text-anchor="middle">1000</text>
+<polyline points="540.00,261.93 632.50,213.19 725.00,191.12 817.50,135.67 910.00,111.41" fill="none" stroke="#36588d" stroke-width="2" />
+<polyline points="540.00,261.66 632.50,213.21 725.00,191.07 817.50,135.68 910.00,111.40" fill="none" stroke="#b33e40" stroke-width="2" />
+<polyline points="540.00,278.73 632.50,234.61 725.00,212.97 817.50,161.47 910.00,135.17" fill="none" stroke="#00806b" stroke-width="2" />
+<polyline points="540.00,278.35 632.50,234.53 725.00,212.98 817.50,161.55 910.00,135.36" fill="none" stroke="#90602a" stroke-width="4" />
+<polyline points="540.00,277.41 632.50,234.28 725.00,212.91 817.50,161.58 910.00,135.09" fill="none" stroke="#823da3" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="70" y="355" font-weight="bold">Both-end</text>
+<line x1="70" y1="554.9983931907561" x2="440" y2="554.9983931907561" stroke="#dfe4eb" />
+<text x="63" y="558.9983931907561" text-anchor="end" font-size="10">10,000</text>
+<line x1="70" y1="517.9998393118451" x2="440" y2="517.9998393118451" stroke="#dfe4eb" />
+<text x="63" y="521.9998393118451" text-anchor="end" font-size="10">100,000</text>
+<line x1="70" y1="480.9999839311122" x2="440" y2="480.9999839311122" stroke="#dfe4eb" />
+<text x="63" y="484.9999839311122" text-anchor="end" font-size="10">1,000,000</text>
+<line x1="70" y1="443.9999983931105" x2="440" y2="443.9999983931105" stroke="#dfe4eb" />
+<text x="63" y="447.9999983931105" text-anchor="end" font-size="10">10,000,000</text>
+<line x1="70" y1="406.99999983931104" x2="440" y2="406.99999983931104" stroke="#dfe4eb" />
+<text x="63" y="410.99999983931104" text-anchor="end" font-size="10">100,000,000</text>
+<text x="70.0" y="575" text-anchor="middle">10</text>
+<text x="162.5" y="575" text-anchor="middle">50</text>
+<text x="255.0" y="575" text-anchor="middle">100</text>
+<text x="347.5" y="575" text-anchor="middle">500</text>
+<text x="440.0" y="575" text-anchor="middle">1000</text>
+<polyline points="70.00,527.58 162.50,478.23 255.00,456.09 347.50,401.46 440.00,376.74" fill="none" stroke="#36588d" stroke-width="2" />
+<polyline points="70.00,532.93 162.50,486.80 255.00,465.11 347.50,411.26 440.00,385.97" fill="none" stroke="#b33e40" stroke-width="2" />
+<polyline points="70.00,536.00 162.50,487.62 255.00,465.20 347.50,412.08 440.00,386.96" fill="none" stroke="#00806b" stroke-width="2" />
+<polyline points="70.00,543.58 162.50,499.53 255.00,477.89 347.50,426.56 440.00,400.24" fill="none" stroke="#90602a" stroke-width="4" />
+<polyline points="70.00,542.58 162.50,499.37 255.00,477.87 347.50,426.42 440.00,400.38" fill="none" stroke="#823da3" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="540" y="355" font-weight="bold">Neither-end</text>
+<line x1="540" y1="554.9983931907561" x2="910" y2="554.9983931907561" stroke="#dfe4eb" />
+<text x="533" y="558.9983931907561" text-anchor="end" font-size="10">10,000</text>
+<line x1="540" y1="517.9998393118451" x2="910" y2="517.9998393118451" stroke="#dfe4eb" />
+<text x="533" y="521.9998393118451" text-anchor="end" font-size="10">100,000</text>
+<line x1="540" y1="480.9999839311122" x2="910" y2="480.9999839311122" stroke="#dfe4eb" />
+<text x="533" y="484.9999839311122" text-anchor="end" font-size="10">1,000,000</text>
+<line x1="540" y1="443.9999983931105" x2="910" y2="443.9999983931105" stroke="#dfe4eb" />
+<text x="533" y="447.9999983931105" text-anchor="end" font-size="10">10,000,000</text>
+<line x1="540" y1="406.99999983931104" x2="910" y2="406.99999983931104" stroke="#dfe4eb" />
+<text x="533" y="410.99999983931104" text-anchor="end" font-size="10">100,000,000</text>
+<text x="540.0" y="575" text-anchor="middle">10</text>
+<text x="632.5" y="575" text-anchor="middle">50</text>
+<text x="725.0" y="575" text-anchor="middle">100</text>
+<text x="817.5" y="575" text-anchor="middle">500</text>
+<text x="910.0" y="575" text-anchor="middle">1000</text>
+<polyline points="540.00,527.81 632.50,478.22 725.00,455.99 817.50,400.49 910.00,376.38" fill="none" stroke="#36588d" stroke-width="2" />
+<polyline points="540.00,527.52 632.50,478.19 725.00,455.89 817.50,400.46 910.00,376.35" fill="none" stroke="#b33e40" stroke-width="2" />
+<polyline points="540.00,527.47 632.50,478.17 725.00,455.85 817.50,400.50 910.00,376.38" fill="none" stroke="#00806b" stroke-width="2" />
+<polyline points="540.00,527.28 632.50,478.19 725.00,455.96 817.50,400.44 910.00,376.13" fill="none" stroke="#90602a" stroke-width="4" />
+<polyline points="540.00,527.01 632.50,478.15 725.00,455.95 817.50,400.43 910.00,376.26" fill="none" stroke="#823da3" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="480" y="608" text-anchor="middle">Input length (characters)</text>
+<line x1="278" y1="644" x2="300" y2="644" stroke="#36588d" stroke-width="3" />
+<text x="306" y="649" >V1</text>
+<line x1="363" y1="644" x2="385" y2="644" stroke="#b33e40" stroke-width="3" />
+<text x="391" y="649" >V2</text>
+<line x1="448" y1="644" x2="470" y2="644" stroke="#00806b" stroke-width="3" />
+<text x="476" y="649" >V3</text>
+<line x1="533" y1="644" x2="555" y2="644" stroke="#90602a" stroke-width="3" />
+<text x="561" y="649" >V4</text>
+<line x1="618" y1="644" x2="640" y2="644" stroke="#823da3" stroke-width="3" stroke-dasharray="4 4"/>
+<text x="646" y="649" >V5</text>
+</g></svg>

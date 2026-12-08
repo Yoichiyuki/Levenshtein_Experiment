@@ -14,5 +14,16 @@
   },
   "dataset_sha256": "8e59caea9895c781892014cb4a2b794460c0b95dc1d9fdf0bb0c5d75f8b7d5bc",
   "timing_repeats": 3,
-  "measurement_order_seed": 215
+  "measurement_order_seed": 215,
+  "memory_execution": {
+    "processes": 5,
+    "note": "Call ranges measured in independent interpreters and merged in seeded order.",
+    "calls_per_process": [
+      1600,
+      100,
+      100,
+      100,
+      100
+    ]
+  }
 }

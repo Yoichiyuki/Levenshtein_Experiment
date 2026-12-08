@@ -63,27 +63,30 @@ def plot(rows, title, output):
 
     values = {(row["category"], row["version"], row["length"]): row["median"] for row in rows}
     # log10(1 + value) keeps zero visible without replacing it.
-    top = max(1, math.ceil(math.log10(1 + max(values.values()))))
-    label(480, 31, f"Median {title.lower()} by input length", 'text-anchor="middle" font-size="22"')
-    label(480, 53, "Equal-width length categories • Shared log₁₀(1 + value) scale",
+    bottom = math.floor(math.log10(1 + min(values.values())))
+    top = max(bottom + 1, math.ceil(math.log10(1 + max(values.values()))))
+    label(480, 31, f"{title} by input length", 'text-anchor="middle" font-size="22"')
+    label(480, 53, "Condition medians • Shared log₁₀(1 + value) scale",
           'text-anchor="middle" fill="#526074"')
     for panel, category in enumerate(CATEGORIES):
         x = 70 + (panel % 2) * 470
         y = 105 + (panel // 2) * 265
         plot_width, plot_height = 370, 185
         label(x, y - 15, category, 'font-weight="bold"')
-        ticks = [0, *(10**exponent for exponent in range(top))]
+        ticks = [10**exponent for exponent in range(max(1, bottom), top)]
+        if bottom == 0:
+            ticks.insert(0, 0)
         for tick in ticks:
-            tick_y = y + plot_height * (1 - math.log10(1 + tick) / top)
+            tick_y = y + plot_height * (top - math.log10(1 + tick)) / (top - bottom)
             line(x, tick_y, x + plot_width, tick_y, "#dfe4eb")
-            if tick != 1:
-                label(x - 7, tick_y + 4, f"{tick:,}", 'text-anchor="end" font-size="10"')
+            label(x - 7, tick_y + 4, f"{tick:,}", 'text-anchor="end" font-size="10"')
         for index, length in enumerate(LENGTHS):
             label(x + index * plot_width / 4, y + plot_height + 20, length, 'text-anchor="middle"')
         for version, color in zip(VERSIONS, COLORS):
             points = [
                 (x + index * plot_width / 4,
-                 y + plot_height * (1 - math.log10(1 + values[category, version, length]) / top))
+                 y + plot_height * (top - math.log10(1 + values[category, version, length]))
+                 / (top - bottom))
                 for index, length in enumerate(LENGTHS)
             ]
             coordinates = " ".join(f"{px:.2f},{py:.2f}" for px, py in points)
