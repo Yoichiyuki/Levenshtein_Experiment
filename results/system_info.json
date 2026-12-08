@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-12-08T09:46:08.724533+00:00",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpu_model": "x86_64",
+  "logical_cpu_count": 8,
+  "python": "3.12.3",
+  "implementation": "CPython",
+  "perf_counter": {
+    "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-09
+  },
+  "dataset_sha256": "8e59caea9895c781892014cb4a2b794460c0b95dc1d9fdf0bb0c5d75f8b7d5bc",
+  "timing_repeats": 3,
+  "measurement_order_seed": 215
+}
